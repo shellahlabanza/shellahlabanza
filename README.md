@@ -1,10 +1,6 @@
-# Hi 👋 I'm Shellah Bea Labanza
-
-![Wave](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
-
-### 💻 Web Developer & Designer
-
----
+<h1 align="left">
+  <img src="https://readme-typing-svg.demolab.com/?font=Quicksand&weight=500&size=18&duration=3500&pause=1200&color=F4A6C0&vCenter=true&width=450&height=35&lines=hi%2C+i%27m+shellahlabanza+%F0%9F%8C%B8;web+developer+%26+designer+%F0%9F%8E%80" />
+</h1>
 
 ## ✨ About Me
 
