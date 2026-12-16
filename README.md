@@ -12,8 +12,6 @@ I'm a student at Jose Rizal University who loves turning ideas into clean, worki
 - ⚙️ Currently learning more about backend development: APIs, databases, and how everything works behind the scenes
 - 🤝 Open to collaborating and meeting fellow developers
 
----
-
 ## 🛠️ Tech Stack
 
 <p align="left">
