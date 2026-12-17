@@ -38,5 +38,7 @@ I'm a student at Jose Rizal University who loves turning ideas into clean, worki
 
 ---
 
-<p align="center">⭐ Thanks for stopping by! ⭐
-https://komarev.com/ghpvc/?username=shellahlabanza&label=profile+views&color=F4A6C0&style=flat-square</p>
+<p align="center">⭐ Thanks for stopping by! ⭐/></p>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=shellahlabanza&label=profile+views&color=F4A6C0&style=flat-square" alt="Profile views" />
+</p>
