@@ -11,6 +11,7 @@ I'm a student at Jose Rizal University who loves turning ideas into clean, worki
 - 🌱 Always learning something new
 - ⚙️ Currently learning more about backend development: APIs, databases, and how everything works behind the scenes
 - 🤝 Open to collaborating and meeting fellow developers
+- 🌸 Peek at the person behind the projects: my cozy corner of the web, [msBee](https://msbee.carrd.co/), with my favorites, a small gallery, and the music I'm listening to
 
 ## 🛠️ Tech Stack
 
