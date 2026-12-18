@@ -6,12 +6,12 @@
 
 I'm a student at Jose Rizal University who loves turning ideas into clean, working websites. I enjoy the whole process: sketching the design, building the interface, and making the data behind it work. I like my projects simple, useful, and easy to use. Right now I'm learning more about backend development.
 
-- 🌍 Based in the Philippines
-- 🎨 I care about good design as much as good code
-- 🌱 Always learning something new
-- ⚙️ Currently learning more about backend development: APIs, databases, and how everything works behind the scenes
-- 🤝 Open to collaborating and meeting fellow developers
-- 🌸 Peek at the person behind the projects: my cozy corner of the web, [msBee](https://msbee.carrd.co/), with my favorites, a small gallery, and the music I'm listening to
+- Based in the Philippines
+- I care about good design as much as good code
+- Always learning something new
+- Currently learning more about backend development: APIs, databases, and how everything works behind the scenes
+- Open to collaborating and meeting fellow developers
+- Peek at the person behind the projects: my cozy corner of the web, [msBee](https://msbee.carrd.co/), with my favorites, a small gallery, and the music I'm listening to
 
 ### 🛠️ Tech Stack
 
