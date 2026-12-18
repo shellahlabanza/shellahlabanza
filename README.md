@@ -1,15 +1,14 @@
 <h1 align="left">
-  <img src="https://readme-typing-svg.demolab.com/?font=Quicksand&weight=500&size=18&duration=3500&pause=1200&color=F4A6C0&vCenter=true&width=450&height=35&lines=hi%2C+i%27m+shellahlabanza+%F0%9F%8C%B8;web+developer+%26+designer+%F0%9F%8E%80" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Quicksand&weight=500&size=18&duration=3500&pause=1200&color=F4A6C0&vCenter=true&width=450&height=35&lines=hi%2C+i%27m+shellahlabanza+%F0%9F%8C%B8;web+developer+%26+designer+%F0%9F%8E%80" alt="hi, i'm shellahlabanza - web developer and designer" />
 </h1>
 
 ### ✨ About Me
 
-I'm a student at Jose Rizal University who loves turning ideas into clean, working websites. I enjoy the whole process: sketching the design, building the interface, and making the data behind it work. I like my projects simple, useful, and easy to use. Right now I'm learning more about backend development.
+I'm a student at Jose Rizal University who loves turning ideas into clean, working websites. I enjoy the whole process: sketching the design, building the interface, and making the data behind it work. I like my projects simple, useful, and easy to use. Right now I'm learning more about backend development: APIs, databases, and how everything works behind the scenes.
 
 - Based in the Philippines
 - I care about good design as much as good code
 - Always learning something new
-- Currently learning more about backend development: APIs, databases, and how everything works behind the scenes
 - Open to collaborating and meeting fellow developers
 - Peek at the person behind the projects: my cozy corner of the web, [msBee](https://msbee.carrd.co/), with my favorites, a small gallery, and the music I'm listening to
 
@@ -44,7 +43,8 @@ I'm a student at Jose Rizal University who loves turning ideas into clean, worki
 
 ---
 
-<p align="center">⭐ Thanks for stopping by! ⭐/></p>
+<p align="center">⭐ Thanks for stopping by! ⭐</p>
+
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=shellahlabanza&label=profile+views&color=F4A6C0&style=flat-square" alt="Profile views" />
 </p>
