@@ -36,6 +36,12 @@ I'm a student at Jose Rizal University who loves turning ideas into clean, worki
 <a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored-dark.svg" alt="MacOS" title="MacOS" width="36" height="36" /></a>
 </p>
 
+- **Languages**: JavaScript, TypeScript, Python, Java
+- **Frontend**: HTML5, CSS3, React, Tailwind CSS
+- **Backend**: Laravel
+- **Databases**: MySQL, PostgreSQL
+- **Tools & Infrastructure**: Git, VS Code, Figma, Docker, AWS, Google Cloud
+
 ---
 
 <p align="center">⭐ Thanks for stopping by! ⭐/></p>
