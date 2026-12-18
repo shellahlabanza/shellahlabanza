@@ -2,9 +2,9 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Quicksand&weight=500&size=18&duration=3500&pause=1200&color=F4A6C0&vCenter=true&width=450&height=35&lines=hi%2C+i%27m+shellahlabanza+%F0%9F%8C%B8;web+developer+%26+designer+%F0%9F%8E%80" />
 </h1>
 
-## ✨ About Me
+### ✨ About Me
 
-I'm a student at Jose Rizal University who loves turning ideas into clean, working websites. I enjoy the whole process: sketching the design, building the interface, and making the data behind it work. I like my projects simple, useful, and easy to use.
+I'm a student at Jose Rizal University who loves turning ideas into clean, working websites. I enjoy the whole process: sketching the design, building the interface, and making the data behind it work. I like my projects simple, useful, and easy to use. Right now I'm learning more about backend development.
 
 - 🌍 Based in the Philippines
 - 🎨 I care about good design as much as good code
@@ -13,7 +13,7 @@ I'm a student at Jose Rizal University who loves turning ideas into clean, worki
 - 🤝 Open to collaborating and meeting fellow developers
 - 🌸 Peek at the person behind the projects: my cozy corner of the web, [msBee](https://msbee.carrd.co/), with my favorites, a small gallery, and the music I'm listening to
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 <p align="left">
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a>
